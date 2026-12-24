@@ -18,4 +18,6 @@
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=Coder-Aayush26&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
 
+<p align="center"><img src="./cat.svg" alt="My commit streak cat" width="600"></p>
+
 ---
